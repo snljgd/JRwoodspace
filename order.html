@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Custom Furniture Enquiry | JR Wood Space</title>
+<meta name="description" content="Plan your custom furniture enquiry with JR Wood Space. Save a draft locally and share it on WhatsApp.">
+<meta name="theme-color" content="#191919">
+<meta property="og:title" content="Custom Furniture Enquiry | JR Wood Space">
+<meta property="og:description" content="Plan your custom furniture enquiry with JR Wood Space. Save a draft locally and share it on WhatsApp.">
+<meta property="og:type" content="website">
+<link rel="icon" type="image/svg+xml" href="assets/logo/fevicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="order">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <a class="brand" href="index.html" aria-label="JR Wood Space home"><img src="assets/logo/logo.png" width="46" height="46" alt=""><span>JR Wood Space</span></a>
+  <button class="nav-toggle" aria-expanded="false" aria-controls="nav" aria-label="Open menu"><span></span><span></span><span></span></button>
+  <nav id="nav" aria-label="Main"><ul><li><a href="index.html" data-nav="home">Home</a></li><li><a href="designs.html" data-nav="designs">Designs</a></li><li><a href="materials.html" data-nav="materials">Materials</a></li><li><a href="gallery.html" data-nav="gallery">Gallery</a></li><li><a href="order.html" data-nav="order" aria-current=page>Order</a></li><li><a href="about.html" data-nav="about">About Us</a></li><li><a href="contact.html" data-nav="contact">Contact Us</a></li></ul></nav>
+  <a class="wish-link" href="designs.html?wishlist=1" aria-label="Saved designs"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-8-5.2-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 5.8-8 11-8 11z" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><b id="wishCount">0</b></a>
+  <a class="btn btn-gold quote" href="order.html">Get a Quote</a>
+</header>
+<main id="main">
+<section class="page-hero"><h1>Custom Enquiry</h1><p>Describe the furniture you want. This form builds an enquiry you can save, download or share on WhatsApp.</p></section>
+<section class="section"><div class="wrap narrow">
+<p class="notice"><strong>Local drafts are not confirmed orders.</strong> Your details stay in this browser. Nothing is sent to any server. To reach JR Wood Space, use the WhatsApp or call buttons at the end.</p>
+<ol class="steps" id="stepBar"><li>Customer</li><li>Requirements</li><li>Details</li><li>Review</li></ol>
+<form id="orderForm" class="form" novalidate>
+<fieldset data-step="0"><legend>Customer information</legend>
+<label>Full name *<input type="text" name="name" required autocomplete="name"><span class="err" data-err="name"></span></label><label>Mobile number *<input type="tel" name="mobile" required autocomplete="tel" inputmode="tel" placeholder="10-digit mobile"><span class="err" data-err="mobile"></span></label>
+<label>Email address *<input type="email" name="email" required autocomplete="email"><span class="err" data-err="email"></span></label><label>Delivery address *<textarea name="address" rows="2" required></textarea><span class="err" data-err="address"></span></label>
+<div class="row"><label>City *<input type="text" name="city" required ><span class="err" data-err="city"></span></label><label>PIN code *<input type="text" name="pin" required inputmode="numeric" maxlength="6"><span class="err" data-err="pin"></span></label></div></fieldset>
+<fieldset data-step="1" hidden><legend>Furniture requirements</legend>
+<div class="row"><label>Furniture category *<select name="category" id="oCat" required></select><span class="err" data-err="category"></span></label>
+<label>Design style *<select name="style" id="oStyle" required></select><span class="err" data-err="style"></span></label></div>
+<div class="row"><label>Preferred material *<select name="material" id="oMat" required></select><span class="err" data-err="material"></span></label>
+<label>Finish<select name="finish"><option value="">No preference</option><option>Natural polish</option><option>Matt</option><option>Glossy PU</option><option>Duco paint</option><option>Open pore</option><option>Laminate finish</option></select></label></div>
+<div class="row3"><label>Length<input type="number" name="length"  min="0" step="any"><span class="err" data-err="length"></span></label><label>Width<input type="number" name="width"  min="0" step="any"><span class="err" data-err="width"></span></label><label>Height<input type="number" name="height"  min="0" step="any"><span class="err" data-err="height"></span></label>
+<label>Unit<select name="unit"><option>ft</option><option>in</option><option>cm</option></select></label></div>
+<div class="row3"><label>Quantity *<input type="number" name="qty" required min="1" value="1"><span class="err" data-err="qty"></span></label><label>Color<input type="text" name="color"  ><span class="err" data-err="color"></span></label><label>Estimated budget<select name="budget"><option value="">Not decided</option><option>Under &#8377;25,000</option><option>&#8377;25,000 to &#8377;75,000</option><option>&#8377;75,000 to &#8377;2,00,000</option><option>Above &#8377;2,00,000</option></select></label></div></fieldset>
+<fieldset data-step="2" hidden><legend>Additional details</legend>
+<label>Reference image (JPG, PNG or WebP, up to 3 MB)<input type="file" id="oFile" accept="image/jpeg,image/png,image/webp"><span class="err" id="fileErr"></span></label>
+<div class="preview" id="preview" hidden><img id="prevImg" alt="Selected reference image" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"><button type="button" class="btn btn-dark" id="rmImg">Remove image</button></div>
+<label>Additional requirements<textarea name="notes" rows="4"></textarea></label>
+<label>Expected delivery timeline *<select name="timeline" required><option value="">Select</option><option>Within 2 weeks</option><option>2 to 4 weeks</option><option>1 to 2 months</option><option>Flexible</option></select><span class="err" data-err="timeline"></span></label></fieldset>
+<fieldset data-step="3" hidden><legend>Review your enquiry</legend><dl class="summary" id="summary"></dl>
+<div class="btn-row"><button type="button" class="btn btn-dark" id="saveDraft">Save draft</button><button type="button" class="btn btn-dark" id="restoreDraft">Restore draft</button><button type="button" class="btn btn-dark" id="dlSummary">Download summary</button><button type="button" class="btn btn-ghost-dark" id="delDraft">Delete draft</button></div>
+<p class="ok" id="draftMsg" role="status"></p>
+<div class="btn-row"><a class="btn btn-gold" id="waSend" target="_blank" rel="noopener" href="https://wa.me/919461100885">Share on WhatsApp</a><a class="btn btn-gold" href="tel:+919461100885">Call +91 9461100885</a></div>
+<p class="small">WhatsApp opens with your summary typed in. You decide whether to press send. Reference images cannot be attached automatically; add it in the chat.</p></fieldset>
+<div class="nav-btns"><button type="button" class="btn btn-ghost-dark" id="prev" hidden>Back</button><button type="button" class="btn btn-gold" id="next">Next</button></div>
+</form></div></section>
+</main>
+<footer class="site-footer">
+  <div class="foot-grid">
+    <div><a class="brand" href="index.html"><img src="assets/logo/logo.png" width="52" height="52" alt=""><span>JR Wood Space</span></a>
+      <p>Crafted with Passion. Built to Last. Custom and ready-design furniture from Nagaur, Rajasthan.</p></div>
+    <div><h3>Explore</h3><ul><li><a href="index.html">Home</a></li><li><a href="designs.html">Designs</a></li><li><a href="materials.html">Materials</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="order.html">Order</a></li><li><a href="about.html">About Us</a></li><li><a href="contact.html">Contact Us</a></li></ul></div>
+    <div><h3>Furniture</h3><ul><li><a href="designs.html?category=luxury-sofa-sets">Luxury Sofa Sets</a></li><li><a href="designs.html?category=wooden-beds">Wooden Beds</a></li><li><a href="designs.html?category=dining-tables">Dining Tables</a></li><li><a href="designs.html?category=designer-chairs">Designer Chairs</a></li><li><a href="designs.html?category=center-tables">Center Tables</a></li><li><a href="designs.html?category=coffee-tables">Coffee Tables</a></li><li><a href="designs.html?category=modular-kitchens">Modular Kitchens</a></li><li><a href="designs.html?category=wardrobes">Wardrobes</a></li><li><a href="designs.html">All 20 categories</a></li></ul></div>
+    <div><h3>Materials</h3><ul><li><a href="designs.html?material=sagwan-wood-teak">Sagwan Wood (Teak)</a></li><li><a href="designs.html?material=shisham-wood">Shisham Wood</a></li><li><a href="designs.html?material=mango-wood">Mango Wood</a></li><li><a href="designs.html?material=solid-wood">Solid Wood</a></li><li><a href="designs.html?material=premium-plywood">Premium Plywood</a></li><li><a href="designs.html?material=laminates">Laminates</a></li><li><a href="designs.html?material=acrylic">Acrylic</a></li><li><a href="materials.html">All materials</a></li></ul></div>
+    <div><h3>Contact</h3><p>JR Wood Space<br>Nagaur, Rajasthan, India<br><a href="tel:+919461100885">+91 9461100885</a></p>
+      <p><a href="https://wa.me/919461100885" rel="noopener" target="_blank">WhatsApp chat</a><br><a href="privacy.html">Privacy Policy</a></p></div>
+  </div>
+  <p class="copy">&copy; <span id="year">2026</span> JR Wood Space. All rights reserved. Images are design inspiration, not verified completed projects.</p>
+</footer>
+<a class="wa-float" href="https://wa.me/919461100885" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.300 1.200-1.800 1.200-.5.1-1 .2-3.300-.7-2.800-1.200-4.600-4-4.700-4.200-.1-.2-1.100-1.500-1.100-2.800s.7-2 1-2.300c.2-.3.500-.3.700-.3h.5c.2 0 .4 0 .6.500l.8 2c.1.200.1.300 0 .5l-.4.600c-.1.200-.3.300-.1.600.2.300.8 1.300 1.700 2.100 1.200 1 2.100 1.300 2.400 1.500.3.100.5.100.6-.1l.9-1.100c.2-.3.400-.2.600-.1l1.900.9c.3.100.5.200.6.300.1.200.1.800-.1 1.400z"/></svg></a>
+<button class="to-top" aria-label="Back to top" hidden>&#8593;</button>
+<script src="js/products.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>
